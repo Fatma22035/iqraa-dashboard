@@ -80,3 +80,5 @@ Mettez le contenu de `site/` dans un dépôt GitHub, puis : Settings › Pages �
 - **Droite à gauche** : les libellés sont à droite et les barres partent de la droite. Les axes du temps vont de droite à gauche (janvier 2024 à droite), tout comme l'axe des durées (0 jour à droite).
 - **Nombres** : les milliers sont séparés par une espace fine insécable (U+202F), qui ne coupe pas le nombre dans un texte arabe. La virgule est le séparateur décimal partout. Les pourcentages sont isolés (U+2066…U+2069).
 - **Couleurs** : bleu pétrole pour la réponse, bleu clair pour le contexte, et le rouge `#b91c1c` seulement pour le mois incomplet, les fiches à vérifier et les volumes manquants. Les familles gardent leur couleur partout et ont toujours une étiquette texte.
+
+**الرابط · Lien** : https://fatma22035.github.io/iqraa-dashboard/
